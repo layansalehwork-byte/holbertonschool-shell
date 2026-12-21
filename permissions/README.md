@@ -5,3 +5,4 @@
 4-empty: creates an empty file called hello
 5-execute: adds execute permission to the owner of the file hello
 6-multiple_permissions: adds x to owner and group, and r to others on hello
+7-everybody: adds execute permission to everybody on hello

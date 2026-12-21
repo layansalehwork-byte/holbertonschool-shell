@@ -8,3 +8,4 @@
 7-everybody: adds execute permission to everybody on hello
 8-James_Bond: gives all permissions on hello to others only
 9-John_Doe: sets the mode of hello to rwxr-x-wx
+10-mirror_permissions: sets the mode of hello the same as olleh

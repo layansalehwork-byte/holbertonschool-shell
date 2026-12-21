@@ -7,3 +7,4 @@
 6-multiple_permissions: adds x to owner and group, and r to others on hello
 7-everybody: adds execute permission to everybody on hello
 8-James_Bond: gives all permissions on hello to others only
+9-John_Doe: sets the mode of hello to rwxr-x-wx

@@ -13,3 +13,4 @@
 12-directory_permissions: creates the directory my_dir with permissions 751
 13-change_group: changes the group owner of hello to school
 14-change_owner_and_group: changes owner to vincent and group to staff
+15-symbolic_link_permissions: changes owner and group of the link _hello
